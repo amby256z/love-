@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Queen Ambires ❤️ | Romantic Love Intro</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }body {
+  overflow: hidden;
+  background: radial-gradient(circle at top, #2b1055, #120018 70%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: white;
+}
+
+.container {
+  position: relative;
+  width: 90%;
+  max-width: 900px;
+  height: 500px;
+  border-radius: 30px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow: 0 0 40px rgba(255, 0, 119, 0.5);
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  opacity: 0;
+  transform: scale(1.1);
+  transition: all 1.5s ease;
+  padding: 20px;
+  text-align: center;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.slide h1 {
+  font-size: 3rem;
+  color: #ff80bf;
+  text-shadow: 0 0 10px #ff4da6,
+               0 0 20px #ff4da6,
+               0 0 40px #ff4da6;
+  animation: glow 2s infinite alternate;
+  margin-bottom: 20px;
+}
+
+.slide p {
+  font-size: 1.3rem;
+  max-width: 700px;
+  line-height: 1.8;
+  color: #ffe6f2;
+  animation: floatText 4s ease-in-out infinite;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #ff4da6,
+                 0 0 20px #ff4da6,
+                 0 0 40px #ff4da6;
+  }
+  to {
+    text-shadow: 0 0 20px #ff99cc,
+                 0 0 40px #ff99cc,
+                 0 0 80px #ff99cc;
+  }
+}
+
+@keyframes floatText {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+.heart {
+  position: absolute;
+  color: #ff4d88;
+  font-size: 24px;
+  pointer-events: none;
+  animation: floatHeart 4s linear forwards;
+  text-shadow: 0 0 10px #ff4d88,
+               0 0 20px #ff4d88;
+}
+
+@keyframes floatHeart {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-150px) scale(2);
+    opacity: 0;
+  }
+}
+
+.sparkle {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: white;
+  animation: sparkle 2s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes sparkle {
+  0% {
+    transform: translateY(0px);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+}
+
+.footer {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+  font-size: 1rem;
+  color: #ffcce6;
+  letter-spacing: 2px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.love-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 4px solid rgba(255,255,255,0.5);
+  box-shadow: 0 0 30px rgba(255,105,180,0.8);
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+  0% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-10px) scale(1.03); }
+  100% { transform: translateY(0px) scale(1); }
+}
+
+.cinematic-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media(max-width: 768px) {
+  .slide h1 {
+    font-size: 2rem;
+  }
+
+  .slide p {
+    font-size: 1rem;
+  }
+}
+
+  </style>
+</head>
+<body>  <audio id="bgMusic" autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+  </audio>  <div class="container"><div class="slide active">
+  <img src="27367.jpg" class="love-photo" alt="Queen Ambires">
+
+  <h1>Queen Ambires, You Are My Happiness ❤️</h1>
+  <p>
+    Every moment with you feels magical. Your smile lights up my world brighter than the stars.
+  </p>
+</div>
+
+<div class="slide">
+  <img src="27423.jpg" class="love-photo" alt="Couple Love">
+  <h1>My Heart Beats For You 💖</h1>
+  <p>
+    In every heartbeat, in every dream, in every little thought... it is always you.
+  </p>
+</div>
+
+<div class="slide">
+  <h1>You Make Life Beautiful 🌹</h1>
+  <p>
+    Your love gives color to my world and peace to my soul. You are truly precious to me.
+  </p>
+</div>
+
+<div class="slide">
+  <h1>Forever With You, Queen ✨</h1>
+  <p>
+    No matter where life takes us, my heart will always choose you again and again.
+  </p>
+</div>
+
+<div class="footer">Made Specially For Queen Ambires ❤️</div>
+
+  </div>  <script>
+    const slides = document.querySelectorAll('.slide');
+    let current = 0;
+
+    function showSlide(index) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[index].classList.add('active');
+    }
+
+    setInterval(() => {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    }, 4000);
+
+    document.addEventListener('mousemove', (e) => {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤';
+      heart.style.left = e.pageX + 'px';
+      heart.style.top = e.pageY + 'px';
+      heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 4000);
+    });
+
+    function createSparkle() {
+      const sparkle = document.createElement('div');
+      sparkle.classList.add('sparkle');
+      sparkle.style.left = Math.random() * window.innerWidth + 'px';
+      sparkle.style.top = window.innerHeight + 'px';
+      sparkle.style.width = sparkle.style.height = Math.random() * 5 + 2 + 'px';
+
+      document.body.appendChild(sparkle);
+
+      setTimeout(() => {
+        sparkle.remove();
+      }, 2000);
+    }
+
+    setInterval(createSparkle, 120);
+  </script></body>
+</html>
